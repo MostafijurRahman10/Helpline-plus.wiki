@@ -1,8 +1,8 @@
 Date/Location: 30-10-2019 
 LOCATION: Bashundhara R/A, Dhaka
 Attendees: Mostafijur Rahman(MR), Shabbir Ahmed(SA),Rakib Hasan (RH),
-Start Time: [6.00 pm]
-End Time: [6:45 pm]
+Start Time: [8.00 pm]
+End Time: [9:30 pm]
 
 
 
