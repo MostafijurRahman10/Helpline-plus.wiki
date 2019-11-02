@@ -10,7 +10,7 @@ End Time: [6:45 pm]
 ## Decisions
 
 * Our team will do a project about an online website which intends to ensure several emergency services as fast as possible to the users.
-* github link to our project: https://github.com/shabbir09/helpline-plus
+* github link to our project: https://github.com/MostafizurRahmanBipul/Helpline-plus
 * We decided to build our project using Php language, we will use xampp as our working environment.
 
 ### Actions
