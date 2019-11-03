@@ -103,7 +103,7 @@ ERD	Entity Relationship Diagram
 •	PHP:
 •	HTML, XML: Hyper Text Markup Language and Extensible markup Language are the predominant markup languages for web pages. It provides a means to describe the structure of text-based information in a document and to supplement that text with interactive forms, embedded images, and other objects.
 •	JavaScript: A client side scripting language used to create dynamic web content and user interface.
-•	Node Js
+•	laravel
 •	CSS
  Tools & Development Environment
 
@@ -172,22 +172,74 @@ Ethnic or Cultural Rules and won't be blocked by the Telecommunication regulator
 
 3.1 Functional Requirements:
 
-User story:
-As a user I want to know is there any available blood donor nearby so that I can find easily with their accurate blood group and last donation date. Also get to know about the availability of desired blood group and for emergency, request donors for blood
+As a User	I want to	So that	Confirmation
+			Success	Failure
+1.as a user	sign in/sign up to the website	I can access and exit the system any time.
+	valid user signed in 
+a. “Remember me” ticked-automatic login next time.
+b. “Remember me” not ticked – force login next time.	display message:
+a. “Email address in wrong format”
+b. “Incorrect user name, please try again”
+c. “Incorrect password, please try again”
+d. “Service unavailable – please try again later”
+2.As a patient	know  doctors information like their name   , email id’s, which specialist and their available service time	I can   communicate further.	Valid patient will see 
+  a. show     doctors name
+b. show which specialist
+c. show email id
+d. show service time 	Display message:
+a. search valid  doctor and try again
+3.As a patient 	hospitals information like   name  ,category ,email id’s ,location so	I can Find nearest hospital to our location and get access to their HOTLINE!	Valid patient will see 
+a.  show                  hospital  name
+b. show  hospital   category
+c. show email id
+d. show exact location 	Display message:
+a. search valid  hospital and try again
+4. As a patient
+	to know is there any available blood donor nearby
+	get to know about the availability of desired blood group and for emergency, request donors for blood
+	Valid patient will see 
+  a. show   available blood donor
+b. show  blood group
+c. show email id
+d. show phone number	Display message:
+a.	search valid  blood group and try again
+b.	search valid  blood donor and try again
+5.Normal user	security officials details like   category  , position ,phone number	 I can Get immediate support from our nearest security services.
+	Valid user will see 
+  a. show   security category
+b. show phone number
+c. show position	Display message:
+a. search valid  security officials and try again
 
-As a user I need   doctors information like their name   , email id’s, which specialist and their available service time so that I can  communicate further.
+6.Normal user
+	
+need  fire station information
+	 
+I can Call Fire Brigade for urgent help nearest to our doorsteps.
+	Valid user will see 
+  a. show   nearest fire station
+b. show  fire station location
+c. show contact number
+	Display message:
+a. search valid  fire station and try again
+7.Normal user
+	searching  option  	I don’t go through all the other unnecessary info	User with valid search 
+a. will be able to see all the same categorized searched post	User with invalid search 
+a. will be told searched category not found
+8.Normal user
 
-As a user I  need  all the hospitals information like   name  ,category ,email id’s ,location so that  I can Find nearest hospital to our location and get access to their HOTLINE!
 
-As a user I need   security officials details like   category  , position ,phone number so that I can Get immediate support from our nearest security services.
 
-As a user I need  fire station information so that I can Call Fire Brigade for urgent help nearest to our doorsteps.
 
-As a user I need   emergency  comment ,post and messaging option so that whenever i need any emergency help anyone can come forward.
 
-As a user I need searching  option  along with user profile so that everyone can know  each others.
+	emergency  comment ,post and messaging option	I can have discussion about my query.	Signed in member will be able to
+a. post comment
+b. edit comment
+c. delete comment	Unsigned member will be asked to
+a. register on the site
+b. sign in for being able to comment
 
-As a user I also need login , logout and two step verification system so that I can access and exit the system any time.
+
 
 
 
