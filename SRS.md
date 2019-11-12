@@ -27,7 +27,7 @@ Rakibul      Islam       ID:  1620408042
 1.4 Product Scope	
 1.5 Risk Definition	
 # CHAPTER 2	
-##Overall Description	
+## Overall Description	
 2.1 User Classes and Characteristics	
 2.2 User Needs	
 2.3 Operating Environment	
@@ -50,12 +50,12 @@ Non Functional Requirements
 
 This website is going to be designed for the normal user,patient and who needs emergency service like fire brigade,blood,security service so on from all over the country from different places. 
 
-##1.3 Intend Use::
+## 1.3 Intend Use::
 
-###•E-medical refers to the process of ensuring health-care services via online. And it is important because it allows patients to have a better and instant healthcare and many more emergency medical needs like blood donation, pharmacy service, ambulance service within a very short amount of time only using internet. The main advantage of online medical help line is that it enables users to have emergency healthcare without being able to physically present at hospitals thus saves a lot of times, energy and money.
+•E-medical refers to the process of ensuring health-care services via online. And it is important because it allows patients to have a better and instant healthcare and many more emergency medical needs like blood donation, pharmacy service, ambulance service within a very short amount of time only using internet. The main advantage of online medical help line is that it enables users to have emergency healthcare without being able to physically present at hospitals thus saves a lot of times, energy and money.
 
 ## 1.4 Product Scope::
-### • HP is aimed towards the patients and doctors who can provide and take services from each other. This project envisages bridging the gap between the doctors, the patients and the normal users and ensure a real time helpline service which will response as quick as possible. MPH	 should be user-friendly, ‘quick to learn’ and reliable software for the above purpose. MPH is intended to be a stand-alone product and should not depend on the availability of other software. It should run on both UNIX and Windows based platform.
+• HP is aimed towards the patients and doctors who can provide and take services from each other. This project envisages bridging the gap between the doctors, the patients and the normal users and ensure a real time helpline service which will response as quick as possible. MPH	 should be user-friendly, ‘quick to learn’ and reliable software for the above purpose. MPH is intended to be a stand-alone product and should not depend on the availability of other software. It should run on both UNIX and Windows based platform.
 
 ## 1.5 Risk Definition::
 Online medical plus can be a real time saver and efficient to use. It can make life easy and risk free. Just make sure you use the right risk management measures, so that your privacy and status is protected. 
@@ -67,7 +67,7 @@ Online medical plus can be a real time saver and efficient to use. It can make l
 
 ## 2. Overall Description::
 
-###2.1	User Classes and Characteristics
+### 2.1	User Classes and Characteristics
 
 In our website there will be two type of user. Primary user and Secondary user. All the visiting persons of our website will be our primary user and there will be admin of our website who will be the secondary user.
 
@@ -175,17 +175,17 @@ user       | post and messaging option       |  about my query.       |       ab
  
 
 
-3.2	Non Functional Requirements
+## 3.2	Non Functional Requirements
 
-Performance Requirements
+## Performance Requirements
 - Performance of the system should be fast and accurate.
 - System shall handle expected and unexpected errors.
 - Should be able to handle large amount of data
 
-Safety Requirements
+## Safety Requirements
 - Must be two server one main server and backup server.
 
-Security Requirements
+## Security Requirements
 - User authentication and validation of members using their unique member ID.
 - Proper accountability which include not allowing a member to see other members account.
 - Only administrator will see and manage all members account.
