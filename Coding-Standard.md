@@ -1072,31 +1072,19 @@ $instance = new class extends \Foo implements
 {
     // Class content
 };
-
 ~~~
 
-## References:
 
-PSR-1: http://www.php-fig.org/psr/psr-1/
+[PSR-1]: http://www.php-fig.org/psr/psr-1/
+[PSR-2]: http://www.php-fig.org/psr/psr-2/
+[keywords]: http://php.net/manual/en/reserved.keywords.php
+[types]: http://php.net/manual/en/reserved.other-reserved-words.php
+[arithmetic]: http://php.net/manual/en/language.operators.arithmetic.php
+[assignment]: http://php.net/manual/en/language.operators.assignment.php
+[comparison]: http://php.net/manual/en/language.operators.comparison.php
+[bitwise]: http://php.net/manual/en/language.operators.bitwise.php
+[logical]: http://php.net/manual/en/language.operators.logical.php
+[string]: http://php.net/manual/en/language.operators.string.php
+[type]: http://php.net/manual/en/language.operators.type.php
 
-PSR-2: http://www.php-fig.org/psr/psr-2/
 
-PSR-12:https://www.php-fig.org/psr/psr-12/
-
-keywords: http://php.net/manual/en/reserved.keywords.php
-
-types: http://php.net/manual/en/reserved.other-reserved-words.php
-
-arithmetic: http://php.net/manual/en/language.operators.arithmetic.php
-
-assignment: http://php.net/manual/en/language.operators.assignment.php
-
-comparison: http://php.net/manual/en/language.operators.comparison.php
-
-bitwise: http://php.net/manual/en/language.operators.bitwise.php
-
-logical: http://php.net/manual/en/language.operators.logical.php
-
-string: http://php.net/manual/en/language.operators.string.php
-
-type: http://php.net/manual/en/language.operators.type.php
