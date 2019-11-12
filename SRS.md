@@ -108,67 +108,43 @@ As we are going to build a responsive web application, our application will able
 ### 3.1	Functional Requirements
 
 
-As a User  |                    I want to	  |        So that       |	     Confirmation
-1.as a     |	sign in/sign up to the website	  | I can access and exit|      Success 	   |        Failure
- user      |                                      |  the system any time |  valid user signed in   |    display message:                  
-           |                                      |                      | a. “Remember me” ticked-|a. “Email address in                       
-           |                                      |                      |automatic login next time|wrong format”
-           |                                      |                      | b. “Remember me” not    |b. “Incorrect user 
-           |                                      |                      | ticked – force login    |name, please try                                   
-           |                                      |                      |next time.               |  again”         |
-           |                                      |                      |                         |c. “Incorrect 
-           |                                      |                      |                         |password,please try
-           |                                      |                      |                         |again”
-           |                                      |                      |                         |d.“Service unavailable
-           |                                      |                      |                         |please try again 
-           |                                      |                      |                         |later
-2.As a     | know  doctors information            |                      |  Valid patient will see  | Display message:
- patient   |  like their name,email id’s,         |   I can   communicate| a. show     doctors namen|a. search valid
-           |  which specialist and their available|   further.           |  b. show which specialist| doctor and try 
-           |  service time                        |                       | c. show email id        |again
-           |                                                              | d. show service time    |
-           |                                      |                         |                       |
-3.As a 	   |   hospitals information like  name,  |  so I can Find nearest  | Valid user will see   | Display message:
-patient    |   category ,email id’s ,location     | Valid patient will see  | a.  show hospital name| a. search valid 
-           |                                      | hospital to our location| b. show  hospital     | hospital and
-           |                                      |and get access to their  |  category             | try again
-           |                                      |      HOTLINE!	    | c. show exact location|
-           |                                                                |                       |
-           |                                      |                         |                       |
-4. As a    |  to know is there any available blood|  get to know about the  | Valid patient will see|   Display message:
-patient	   |  donor nearby                        |  availability of desired|a. show available blood|  a.search valid
-           |                                      | blood   group and for   |  donor                |   blood group
-           |                                      | emergency, request      | b. show  blood group  |      and try again
-           | 	                                  |  donors for blood       | c. show email id      |  b.search valid
-	   |                                                                | d. show phone number  |   blood donor
-	   |                                     |                          |                       |  and try again
-           |                                     |                          |                       |
-5.Normal   |security officials details like      | I can Get immediate      |Valid user will see    | Display message:
-user       | category,position ,phone number|    |support from our          |a.show security category|a. search valid 
-	   |                                     | nearest security         |b. show phone number    | security officials
-           |                                     | services.                | c. show position       | and try again
-           |                                    |                           |                         |
-	   |                                    |                           |                         |
-6.Normal   |fire station information         | I can Call Fire              |Valid user will see      |  Display message:
-user 	   |                                 | Brigade                      |a. show  nearest fire    | a. search valid 
-           |                                 | for urgent help              |  station                | fire station 
-	   |                                 | nearest to                   | b. show  fire station   |  and try again
-           |                                      |our doorsteps.           |location                 |
-	   |                                                                |c. show contact number   |
-           |                                 |                       |                                |
-7.Normal   |    searching  option            | I don’t go through all| User with valid search    |User with invalid search
-user 	   |                                 | the other unnecessary  | a. will be able to see     |a. will be told 
-           |                                 | info                   | all the same categorized   | searched category
-           |                                 |                        |  searched post                |not found
-           |                                 |                        |
-           |                                 |                	      |                           |
-           |                                 |                        |                           |
-8.Normal   | emergency  comment ,     	     |  I can have discussion |	Signed in member will be|  Unsigned member will be
-user       | post and messaging option       |  about my query.       |       able to             |          asked to
-           |                                 |                        | a. post comment           |a. register on the 
-           |                                 |                        |                           |          site
-           |                                 |                        | b. edit comment           |b. sign in for being     
-           |                                 |                        | c. delete comment         |able to comment
+|As a User |I want to | So that
+|----------|----------|--------|
+|1.As a user | sign in/sign up to the website| I can access and exit the system any time|  
+|2.As a patient | know doctors information like their name,email id’s,which specialist and their available service time| i can communicate further|
+|3.As a patient |hospitals information like name ,category,email id’s ,location |I can Find nearest hospital to our location and get access to their HOTLINE!|
+|4. As a patient|to know is there any available blood donor nearby|get to know about the availability of desired blood group and for emergency, request donors for blood|
+|5.Normal user|security officials details like category,position ,phone number|I can Get immediate support from our nearest security services|
+|6.Normal user|need  fire station information|I can Call Fire Brigade for urgent help nearest to our doorsteps|
+|7.Normal user|searching  option| I don’t go through all the other unnecessary info|
+
+
+## Confirmation
+| Index no | Success | Failure |
+|----------|---------|---------|
+|User 1|valid user signed in a. “Remember me” ticked-automatic login next time. b. “Remember me” not ticked – force login next time| display message: a. “Email address in wrong format” b. “Incorrect user name, please try again” c. “Incorrect password, please try again” d. “Service unavailable – please try again later|
+|User 2|Valid patient will see a. show doctors name b. show which specialist c. show doctors email id d. show service time |Display message: a. search valid  doctor and try again|
+|User 3|Valid patient will see a.  show  hospital  name b. show  hospital   category c. show email id d. show exact location |Display message: a. search valid  hospital and try again|
+|User 4|Valid patient will see a. show   available blood donor b. show  blood group c. show email id d. show phone number| Display message: a. search valid  blood group and try again b. search valid  blood donor and try again|
+|User 5|Valid user will see  a. show   security category b. show phone number c. show position |Display message: a. search valid  security officials and try again|
+|User 6|Valid user will see a. show   nearest fire station b. show  fire station location c. show contact number| Display message: a. search valid  fire station and try again|
+|User 7|User with valid search a. will be able to see all the same categorized searched post | User with invalid search a. will be told searched category not found|
+|User 8|Signed in member will be able to a. post comment b. edit comment c. delete comment d. block user| Unsigned member will be asked to a. register on the site b. sign in for being able to comment|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 	
 
