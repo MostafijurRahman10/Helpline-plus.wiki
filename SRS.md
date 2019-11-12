@@ -18,10 +18,10 @@ Rakibul      Islam       ID:  1620408042
 
 
 
-## Table of Contents
-# CHAPTER 1	
+# Table of Contents
+## CHAPTER 1	
 ### Introduction	
-1.1 Purpose	
+1.1 Purpose1.2 Intended Audience	
 1.2 Intended Audience	
 1.3 Intended Use	
 1.4 Product Scope	
