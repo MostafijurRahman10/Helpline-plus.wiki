@@ -74,3 +74,5 @@ phpDox have 2 engines :
 
 * **HTML**
 * **XML**
+
+**Reference:** http://phpdox.de/documentation.html
