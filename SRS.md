@@ -21,13 +21,13 @@ Rakibul      Islam       ID:  1620408042
 # Table of Contents
 ## CHAPTER 1	
 ### Introduction	
-1.1 Purpose1.2 Intended Audience	
+1.1 Purpose	
 1.2 Intended Audience	
 1.3 Intended Use	
 1.4 Product Scope	
 1.5 Risk Definition	
-CHAPTER 2	
-Overall Description	
+# CHAPTER 2	
+##Overall Description	
 2.1 User Classes and Characteristics	
 2.2 User Needs	
 2.3 Operating Environment	
@@ -41,40 +41,40 @@ Non Functional Requirements
                          
 				
 
-1. Introduction::
+# 1. Introduction::
 
-1.1 Purpose::
+## 1.1 Purpose::
 • The “Helpline Plus”  web application is intended to provide an efficient solution for patients as well as doctors and health professionals through a single gateway using the internet as the sole medium. It will enable patients to find all kinds of medical needs like Doctor’s appointment, hospitals, diagnostic centers, pharmacy, blood bank etc. on online without having to visit the medical centers physically. The administration module will enable a system administrator to maintain various lists of user’s emergency needs. 
 
-1.2 Intended Audience::
+## 1.2 Intended Audience::
 
 This website is going to be designed for the normal user,patient and who needs emergency service like fire brigade,blood,security service so on from all over the country from different places. 
 
-1.3 Intend Use::
+##1.3 Intend Use::
 
-•E-medical refers to the process of ensuring health-care services via online. And it is important because it allows patients to have a better and instant healthcare and many more emergency medical needs like blood donation, pharmacy service, ambulance service within a very short amount of time only using internet. The main advantage of online medical help line is that it enables users to have emergency healthcare without being able to physically present at hospitals thus saves a lot of times, energy and money.
+###•E-medical refers to the process of ensuring health-care services via online. And it is important because it allows patients to have a better and instant healthcare and many more emergency medical needs like blood donation, pharmacy service, ambulance service within a very short amount of time only using internet. The main advantage of online medical help line is that it enables users to have emergency healthcare without being able to physically present at hospitals thus saves a lot of times, energy and money.
 
-1.4 Product Scope::
-• HP is aimed towards the patients and doctors who can provide and take services from each other. This project envisages bridging the gap between the doctors, the patients and the normal users and ensure a real time helpline service which will response as quick as possible. MPH	 should be user-friendly, ‘quick to learn’ and reliable software for the above purpose. MPH is intended to be a stand-alone product and should not depend on the availability of other software. It should run on both UNIX and Windows based platform.
+## 1.4 Product Scope::
+### • HP is aimed towards the patients and doctors who can provide and take services from each other. This project envisages bridging the gap between the doctors, the patients and the normal users and ensure a real time helpline service which will response as quick as possible. MPH	 should be user-friendly, ‘quick to learn’ and reliable software for the above purpose. MPH is intended to be a stand-alone product and should not depend on the availability of other software. It should run on both UNIX and Windows based platform.
 
-1.5 Risk Definition::
+## 1.5 Risk Definition::
 Online medical plus can be a real time saver and efficient to use. It can make life easy and risk free. Just make sure you use the right risk management measures, so that your privacy and status is protected. 
 
 
 
-Chapter 2
+# Chapter 2
 
 
-2. Overall Description::
+## 2. Overall Description::
 
-2.1	User Classes and Characteristics
+###2.1	User Classes and Characteristics
 
 In our website there will be two type of user. Primary user and Secondary user. All the visiting persons of our website will be our primary user and there will be admin of our website who will be the secondary user.
 
 A primary user will able see the content of our website, post on our website and delete his/her post from the website. Primary user will also be to track the event location. A secondary user will be able to control the website. He/ She will be able delete any post of a user if necessary, block a user from the website. 
 A user must open an account on the website with his email id to get access to the website.
 
-2.2 User Needs	
+### 2.2 User Needs	
 •User:administrator
 The Administrator is the super user and has complete control over all the activities that can be performed. The application notifies the administrator of all help based requests, and the administrator can then approve or reject them. The administrator also manages the list of available hospitals, pharmacies etc. The administrator can also view and delete entries in the any list.
 
@@ -84,16 +84,16 @@ The Administrator is the super user and has complete control over all the activi
 •User: Doctors
  A doctor can response to any request from patients and also can check their profile information and contact with them via chat interfaces and vice versa. The user can also decide to close account temporarily and remove it from the website.
 
-2.3 Operating Environment 
+## 2.3 Operating Environment 
 As we are going to build a responsive web application, our application will able to run on any 	operating system and device that supports HTML5, CSS3, Php, Laravel ..
 
-2.4 Constraints	
+## 2.4 Constraints	
 •There is no maintainability of back up so availability will get affected.
 •Limited to HTTP/HTTPS.
 •No multilingual support Currently the only constraint of our project is lack of money as we would like have our own 	dedicated server for the website.
 
 
-2.5 Assumptions 
+## 2.5 Assumptions 
 
 •Client/User has an active Internet Connection or has access to one to view the Website.
 •Client/User runs an operating system which Supports Internet Browsing.
@@ -101,11 +101,11 @@ As we are going to build a responsive web application, our application will able
 •Device screen size: There could be different size or type of monitor in future. We may need to change the interface of our website
 
 
-Chapter 3
+# Chapter 3
 
-Requirements
+## Requirements
 
-3.1	Functional Requirements
+### 3.1	Functional Requirements
 
 
 As a User  |                    I want to	  |        So that       |	     Confirmation
