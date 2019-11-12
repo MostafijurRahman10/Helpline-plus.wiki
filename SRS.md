@@ -62,7 +62,7 @@ Online medical plus can be a real time saver and efficient to use. It can make l
 
 
 
-# Chapter 2
+## Chapter 2
 
 
 ## 2. Overall Description::
@@ -101,7 +101,7 @@ As we are going to build a responsive web application, our application will able
 •Device screen size: There could be different size or type of monitor in future. We may need to change the interface of our website
 
 
-# Chapter 3
+## Chapter 3
 
 ## Requirements
 
