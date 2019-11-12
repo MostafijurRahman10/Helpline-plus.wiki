@@ -18,7 +18,7 @@
 * Git merge conflict research-------RH/MR-------14/11/2019
 
 * ER diagram   ---------- SA/RH--------15/11/2019
-* Database Schema---------SA-----------15/11/2019
-* User Interface (UI)------MR----------15/11/2019
+* Database Schema---------SA/MR-----------15/11/2019
+* User Interface (UI)------MR/RH----------15/11/2019
 
 
