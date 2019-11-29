@@ -117,6 +117,7 @@ As we are going to build a responsive web application, our application will able
 |5.Normal user|security officials details like category,position ,phone number|I can Get immediate support from our nearest security services|
 |6.Normal user|need  fire station information|I can Call Fire Brigade for urgent help nearest to our doorsteps|
 |7.Normal user|searching  option| I don’t go through all the other unnecessary info|
+|8.Normal user|emergency  comment ,post and messaging option|I can have discussion about my query|
 
 
 ## Confirmation
