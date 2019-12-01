@@ -1,4 +1,4 @@
-# PHP code to check wether a number is prime or Not 
+# PHP code to check whether a number is prime or Not 
 ## function primeCheck($number){ 
     if ($number == 1) 
     return 0; 
