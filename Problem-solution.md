@@ -19,7 +19,7 @@
         echo $Num1;
       }
       else{
-        if($num2>$num1 && $num2>$num3){
+        if($num2>$Num1 && $Num2>$Num3){
           echo $Num2;
         }
         else
