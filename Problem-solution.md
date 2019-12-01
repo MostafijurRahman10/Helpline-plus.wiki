@@ -1,13 +1,22 @@
 # PHP code to check whether a number is prime or Not 
-## function PrimeCheck($Number){ 
-    if ($Number == 1) 
-    return 0; 
-    for ($Count = 2; $Count <= $Number/2; $Count++){ 
-        if ($Number % $Count == 0) 
-            return 0; 
-    } 
-    return 1; 
-} 
+## public function PrimeCheck($Number)
+  {
+	$Flag=1;
+	if ($Number == 1 || $Number == 2) 
+		return 0; 
+			
+	for ($Count = 2; $Count <= $Number/2; $Count++)
+	{ 
+		if ($Number % $Count == 0)
+			{
+				Flag=0;
+				return Flag;
+			}
+	} 
+	
+	if($Flag==1)
+		return 1; 
+ }
  
 
 
