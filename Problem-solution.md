@@ -2,8 +2,8 @@
 ## function PrimeCheck($Number){ 
     if ($Number == 1) 
     return 0; 
-    for ($I = 2; $I <= $Number/2; $I++){ 
-        if ($Number % $I == 0) 
+    for ($Count = 2; $Count <= $Number/2; $Count++){ 
+        if ($Number % $Count == 0) 
             return 0; 
     } 
     return 1; 
