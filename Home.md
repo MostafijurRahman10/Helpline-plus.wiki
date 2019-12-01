@@ -15,5 +15,5 @@
  **Contributors:**
 
 * _**Shabbir Ahmed**_
-* _**Rakib Hasan**_
+* _**Md.Rakibul Hasan**_
 * _**Mostafijur Rahman**_
