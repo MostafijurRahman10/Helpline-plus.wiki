@@ -1,13 +1,15 @@
 We are going to use mostly PHP for our project, we are going to follow the PHP coding standard PSR-12 for our project.
-# Extended Coding Style Guide
+# Extended Coding Style Guide:
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD",
 "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be
 interpreted as described in [RFC 2119][].
 
-[RFC 2119]: http://tools.ietf.org/html/rfc2119
 
-## Overview
+***
+
+
+## Overview:
 
 This specification extends, expands and replaces [PSR-2][], the coding style guide and
 requires adherence to [PSR-1][], the basic coding standard.
@@ -16,10 +18,7 @@ Like [PSR-2][], the intent of this specification is to reduce cognitive friction
 scanning code from different authors. It does so by enumerating a shared set of rules
 and expectations about how to format PHP code. This PSR seeks to provide a set way that
 coding style tools can implement, projects can declare adherence to and developers
-can easily relate to between different projects. When various authors collaborate
-across multiple projects, it helps to have one set of guidelines to be used among
-all those projects. Thus, the benefit of this guide is not in the rules themselves
-but the sharing of those rules.
+can easily relate to between different projects.
 
 [PSR-2][] was accepted in 2012 and since then a number of changes have been made to PHP
 which has implications for coding style guidelines. Whilst [PSR-2] is very comprehensive
@@ -28,12 +27,16 @@ open to interpretation. This PSR, therefore, seeks to clarify the content of PSR
 a more modern context with new functionality available, and make the errata to PSR-2
 binding.
 
-### Previous language versions
+***
+
+### Previous language versions:
 
 Throughout this document, any instructions MAY be ignored if they do not exist in versions
 of PHP supported by your project.
 
-### Example
+***
+
+### Example:
 
 This example encompasses some of the rules below as a quick overview:
 
@@ -71,16 +74,20 @@ class Foo extends Bar implements FooInterface
 }
 ~~~
 
-## 2. General
+***
 
-### 2.1 Basic Coding Standard
+## 2. General:
+
+### 2.1 Basic Coding Standard:
 
 Code MUST follow all rules outlined in [PSR-1].
 
 The term 'StudlyCaps' in PSR-1 MUST be interpreted as PascalCase where the first letter of
 each word is capitalized including the very first letter.
 
-### 2.2 Files
+***
+
+### 2.2 Files:
 
 All PHP files MUST use the Unix LF (linefeed) line ending only.
 
@@ -88,7 +95,9 @@ All PHP files MUST end with a non-blank line, terminated with a single LF.
 
 The closing `?>` tag MUST be omitted from files containing only PHP.
 
-### 2.3 Lines
+***
+
+### 2.3 Lines:
 
 There MUST NOT be a hard limit on line length.
 
@@ -104,12 +113,16 @@ blocks of code except where explicitly forbidden.
 
 There MUST NOT be more than one statement per line.
 
-### 2.4 Indenting
+***
+
+### 2.4 Indenting:
 
 Code MUST use an indent of 4 spaces for each indent level, and MUST NOT use
 tabs for indenting.
 
-### 2.5 Keywords and Types
+***
+
+### 2.5 Keywords and Types:
 
 All PHP reserved keywords and types [[1]][keywords][[2]][types] MUST be in lower case.
 
@@ -118,7 +131,9 @@ Any new types and keywords added to future PHP versions MUST be in lower case.
 Short form of type keywords MUST be used i.e. `bool` instead of `boolean`,
 `int` instead of `integer` etc.
 
-## 3. Declare Statements, Namespace, and Import Statements
+***
+
+## 3. Declare Statements, Namespace, and Import Statements:
 
 The header of a PHP file may consist of a number of different blocks. If present,
 each of the blocks below MUST be separated by a single blank line, and MUST NOT contain
@@ -146,92 +161,11 @@ opening and closing tags.
 Import statements MUST never begin with a leading backslash as they
 must always be fully qualified.
 
-The following example illustrates a complete list of all blocks:
 
-~~~php
-<?php
+***
 
-/**
- * This file contains an example of coding styles.
- */
 
-declare(strict_types=1);
-
-namespace Vendor\Package;
-
-use Vendor\Package\{ClassA as A, ClassB, ClassC as C};
-use Vendor\Package\SomeNamespace\ClassD as D;
-use Vendor\Package\AnotherNamespace\ClassE as E;
-
-use function Vendor\Package\{functionA, functionB, functionC};
-use function Another\Vendor\functionD;
-
-use const Vendor\Package\{CONSTANT_A, CONSTANT_B, CONSTANT_C};
-use const Another\Vendor\CONSTANT_D;
-
-/**
- * FooBar is an example class.
- */
-class FooBar
-{
-    // ... additional PHP code ...
-}
-
-~~~
-
-Compound namespaces with a depth of more than two MUST NOT be used. Therefore the
-following is the maximum compounding depth allowed:
-~~~php
-<?php
-
-use Vendor\Package\SomeNamespace\{
-    SubnamespaceOne\ClassA,
-    SubnamespaceOne\ClassB,
-    SubnamespaceTwo\ClassY,
-    ClassZ,
-};
-~~~
-
-And the following would not be allowed:
-
-~~~php
-<?php
-
-use Vendor\Package\SomeNamespace\{
-    SubnamespaceOne\AnotherNamespace\ClassA,
-    SubnamespaceOne\ClassB,
-    ClassZ,
-};
-~~~
-
-When wishing to declare strict types in files containing markup outside PHP
-opening and closing tags, the declaration MUST be on the first line of the file
-and include an opening PHP tag, the strict types declaration and closing tag.
-
-For example:
-~~~php
-<?php declare(strict_types=1) ?>
-<html>
-<body>
-    <?php
-        // ... additional PHP code ...
-    ?>
-</body>
-</html>
-~~~
-
-Declare statements MUST contain no spaces and MUST be exactly `declare(strict_types=1)`
-(with an optional semi-colon terminator).
-
-Block declare statements are allowed and MUST be formatted as below. Note position of
-braces and spacing:
-~~~php
-declare(ticks=1) {
-    // some code
-}
-~~~
-
-## 4. Classes, Properties, and Methods
+## 4. Classes, Properties, and Methods:
 
 The term "class" refers to all classes, interfaces, and traits.
 
@@ -245,7 +179,9 @@ there are no arguments passed to the constructor.
 new Foo();
 ~~~
 
-### 4.1 Extends and Implements
+***
+
+### 4.1 Extends and Implements:
 
 The `extends` and `implements` keywords MUST be declared on the same line as
 the class name.
@@ -297,99 +233,13 @@ class ClassName extends ParentClass implements
 }
 ~~~
 
-### 4.2 Using traits
 
-The `use` keyword used inside the classes to implement traits MUST be
-declared on the next line after the opening brace.
+***
 
-~~~php
-<?php
 
-namespace Vendor\Package;
-
-use Vendor\Package\FirstTrait;
-
-class ClassName
-{
-    use FirstTrait;
-}
-~~~
-
-Each individual trait that is imported into a class MUST be included
-one-per-line and each inclusion MUST have its own `use` import statement.
-
-~~~php
-<?php
-
-namespace Vendor\Package;
-
-use Vendor\Package\FirstTrait;
-use Vendor\Package\SecondTrait;
-use Vendor\Package\ThirdTrait;
-
-class ClassName
-{
-    use FirstTrait;
-    use SecondTrait;
-    use ThirdTrait;
-}
-~~~
-
-When the class has nothing after the `use` import statement, the class
-closing brace MUST be on the next line after the `use` import statement.
-
-~~~php
-<?php
-
-namespace Vendor\Package;
-
-use Vendor\Package\FirstTrait;
-
-class ClassName
-{
-    use FirstTrait;
-}
-~~~
-
-Otherwise, it MUST have a blank line after the `use` import statement.
-
-~~~php
-<?php
-
-namespace Vendor\Package;
-
-use Vendor\Package\FirstTrait;
-
-class ClassName
-{
-    use FirstTrait;
-
-    private $property;
-}
-~~~
-
-When using the `insteadof` and `as` operators they must be used as follows taking
-note of indentation, spacing, and new lines.
-
-~~~php
-<?php
-
-class Talker
-{
-    use A, B, C {
-        B::smallTalk insteadof A;
-        A::bigTalk insteadof C;
-        C::mediumTalk as FooBar;
-    }
-}
-~~~
-
-### 4.3 Properties and Constants
+### 4.3 Properties and Constants:
 
 Visibility MUST be declared on all properties.
-
-Visibility MUST be declared on all constants if your project PHP minimum
-version supports constant visibilities (PHP 7.1 or later).
 
 The `var` keyword MUST NOT be used to declare a property.
 
@@ -415,7 +265,9 @@ class ClassName
 }
 ~~~
 
-### 4.4 Methods and Functions
+***
+
+### 4.4 Methods and Functions:
 
 Visibility MUST be declared on all methods.
 
@@ -457,7 +309,9 @@ function fooBarBaz($arg1, &$arg2, $arg3 = [])
 }
 ~~~
 
-### 4.5 Method and Function Arguments
+***
+
+### 4.5 Method and Function Arguments:
 
 In the argument list, there MUST NOT be a space before each comma, and there
 MUST be one space after each comma.
@@ -479,103 +333,11 @@ class ClassName
 }
 ~~~
 
-Argument lists MAY be split across multiple lines, where each subsequent line
-is indented once. When doing so, the first item in the list MUST be on the
-next line, and there MUST be only one argument per line.
 
-When the argument list is split across multiple lines, the closing parenthesis
-and opening brace MUST be placed together on their own line with one space
-between them.
+***
 
-~~~php
-<?php
 
-namespace Vendor\Package;
-
-class ClassName
-{
-    public function aVeryLongMethodName(
-        ClassTypeHint $arg1,
-        &$arg2,
-        array $arg3 = []
-    ) {
-        // method body
-    }
-}
-~~~
-
-When you have a return type declaration present, there MUST be one space after
-the colon followed by the type declaration. The colon and declaration MUST be
-on the same line as the argument list closing parenthesis with no spaces between
-the two characters.
-
-~~~php
-<?php
-
-declare(strict_types=1);
-
-namespace Vendor\Package;
-
-class ReturnTypeVariations
-{
-    public function functionName(int $arg1, $arg2): string
-    {
-        return 'foo';
-    }
-
-    public function anotherFunction(
-        string $foo,
-        string $bar,
-        int $baz
-    ): string {
-        return 'foo';
-    }
-}
-~~~
-
-In nullable type declarations, there MUST NOT be a space between the question mark
-and the type.
-
-~~~php
-<?php
-
-declare(strict_types=1);
-
-namespace Vendor\Package;
-
-class ReturnTypeVariations
-{
-    public function functionName(?string $arg1, ?int &$arg2): ?string
-    {
-        return 'foo';
-    }
-}
-~~~
-
-When using the reference operator `&` before an argument, there MUST NOT be
-a space after it, like in the previous example.
-
-There MUST NOT be a space between the variadic three dot operator and the argument
-name:
-
-```php
-public function process(string $algorithm, ...$parts)
-{
-    // processing
-}
-```
-
-When combining both the reference operator and the variadic three dot operator,
-there MUST NOT be any space between the two of them:
-
-```php
-public function process(string $algorithm, &...$parts)
-{
-    // processing
-}
-```
-
-### 4.6 `abstract`, `final`, and `static`
+### 4.6 `abstract`, `final`, and `static`:
 
 When present, the `abstract` and `final` declarations MUST precede the
 visibility declaration.
@@ -601,7 +363,7 @@ abstract class ClassName
 }
 ~~~
 
-### 4.7 Method and Function Calls
+### 4.7 Method and Function Calls:
 
 When making a method or function call, there MUST NOT be a space between the
 method or function name and the opening parenthesis, there MUST NOT be a space
@@ -645,7 +407,9 @@ $app->get('/hello/{name}', function ($name) use ($app) {
 });
 ~~~
 
-## 5. Control Structures
+***
+
+## 5. Control Structures:
 
 The general style rules for control structures are as follows:
 
@@ -662,7 +426,9 @@ The body of each structure MUST be enclosed by braces. This standardizes how
 the structures look and reduces the likelihood of introducing errors as new
 lines get added to the body.
 
-### 5.1 `if`, `elseif`, `else`
+***
+
+### 5.1 `if`, `elseif`, `else`:
 
 An `if` structure looks like the following. Note the placement of parentheses,
 spaces, and braces; and that `else` and `elseif` are on the same line as the
@@ -706,7 +472,9 @@ if (
 }
 ~~~
 
-### 5.2 `switch`, `case`
+***
+
+### 5.2 `switch`, `case`:
 
 A `switch` structure looks like the following. Note the placement of
 parentheses, spaces, and braces. The `case` statement MUST be indented once
@@ -753,7 +521,9 @@ switch (
 }
 ~~~
 
-### 5.3 `while`, `do while`
+***
+
+### 5.3 `while`, `do while`:
 
 A `while` statement looks like the following. Note the placement of
 parentheses, spaces, and braces.
@@ -811,7 +581,9 @@ do {
 );
 ~~~
 
-### 5.4 `for`
+***
+
+### 5.4 `for`:
 
 A `for` statement looks like the following. Note the placement of parentheses,
 spaces, and braces.
@@ -841,7 +613,9 @@ for (
 }
 ~~~
 
-### 5.5 `foreach`
+***
+
+### 5.5 `foreach`:
 
 A `foreach` statement looks like the following. Note the placement of
 parentheses, spaces, and braces.
@@ -854,7 +628,9 @@ foreach ($iterable as $key => $value) {
 }
 ~~~
 
-### 5.6 `try`, `catch`, `finally`
+***
+
+### 5.6 `try`, `catch`, `finally`:
 
 A `try-catch-finally` block looks like the following. Note the placement of
 parentheses, spaces, and braces.
@@ -873,7 +649,9 @@ try {
 }
 ~~~
 
-## 6. Operators
+***
+
+## 6. Operators:
 
 Style rules for operators are grouped by arity (the number of operands they take).
 
@@ -882,7 +660,9 @@ used for readability purposes.
 
 All operators not described here are left undefined.
 
-### 6.1. Unary operators
+***
+
+### 6.1. Unary operators:
 
 The increment/decrement operators MUST NOT have any space between
 the operator and operand.
@@ -896,7 +676,9 @@ Type casting operators MUST NOT have any space within the parentheses:
 $intValue = (int) $input;
 ~~~
 
-### 6.2. Binary operators
+***
+
+### 6.2. Binary operators:
 
 All binary [arithmetic][], [comparison][], [assignment][], [bitwise][],
 [logical][], [string][], and [type][] operators MUST be preceded and
@@ -909,7 +691,9 @@ if ($a === $b) {
 }
 ~~~
 
-### 6.3. Ternary operators
+***
+
+### 6.3. Ternary operators:
 
 The conditional operator, also known simply as the ternary operator, MUST be
 preceded and followed by at least one space around both the `?`
@@ -924,123 +708,11 @@ MUST follow the same style rules as other binary [comparison][] operators:
 $variable = $foo ?: 'bar';
 ~~~
 
-## 7. Closures
 
-Closures MUST be declared with a space after the `function` keyword, and a
-space before and after the `use` keyword.
+***
 
-The opening brace MUST go on the same line, and the closing brace MUST go on
-the next line following the body.
 
-There MUST NOT be a space after the opening parenthesis of the argument list
-or variable list, and there MUST NOT be a space before the closing parenthesis
-of the argument list or variable list.
-
-In the argument list and variable list, there MUST NOT be a space before each
-comma, and there MUST be one space after each comma.
-
-Closure arguments with default values MUST go at the end of the argument
-list.
-
-If a return type is present, it MUST follow the same rules as with normal
-functions and methods; if the `use` keyword is present, the colon MUST follow
-the `use` list closing parentheses with no spaces between the two characters.
-
-A closure declaration looks like the following. Note the placement of
-parentheses, commas, spaces, and braces:
-
-~~~php
-<?php
-
-$closureWithArgs = function ($arg1, $arg2) {
-    // body
-};
-
-$closureWithArgsAndVars = function ($arg1, $arg2) use ($var1, $var2) {
-    // body
-};
-
-$closureWithArgsVarsAndReturn = function ($arg1, $arg2) use ($var1, $var2): bool {
-    // body
-};
-~~~
-
-Argument lists and variable lists MAY be split across multiple lines, where
-each subsequent line is indented once. When doing so, the first item in the
-list MUST be on the next line, and there MUST be only one argument or variable
-per line.
-
-When the ending list (whether of arguments or variables) is split across
-multiple lines, the closing parenthesis and opening brace MUST be placed
-together on their own line with one space between them.
-
-The following are examples of closures with and without argument lists and
-variable lists split across multiple lines.
-
-~~~php
-<?php
-
-$longArgs_noVars = function (
-    $longArgument,
-    $longerArgument,
-    $muchLongerArgument
-) {
-   // body
-};
-
-$noArgs_longVars = function () use (
-    $longVar1,
-    $longerVar2,
-    $muchLongerVar3
-) {
-   // body
-};
-
-$longArgs_longVars = function (
-    $longArgument,
-    $longerArgument,
-    $muchLongerArgument
-) use (
-    $longVar1,
-    $longerVar2,
-    $muchLongerVar3
-) {
-   // body
-};
-
-$longArgs_shortVars = function (
-    $longArgument,
-    $longerArgument,
-    $muchLongerArgument
-) use ($var1) {
-   // body
-};
-
-$shortArgs_longVars = function ($arg) use (
-    $longVar1,
-    $longerVar2,
-    $muchLongerVar3
-) {
-   // body
-};
-~~~
-
-Note that the formatting rules also apply when the closure is used directly
-in a function or method call as an argument.
-
-~~~php
-<?php
-
-$foo->bar(
-    $arg1,
-    function ($arg2) use ($var1) {
-        // body
-    },
-    $arg3
-);
-~~~
-
-## 8. Anonymous Classes
+## 8. Anonymous Classes:
 
 Anonymous Classes MUST follow the same guidelines and principles as closures
 in the above section.
@@ -1074,6 +746,8 @@ $instance = new class extends \Foo implements
 };
 ~~~
 
+
+***
 
 [PSR-1]: http://www.php-fig.org/psr/psr-1/
 [PSR-2]: http://www.php-fig.org/psr/psr-2/
