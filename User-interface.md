@@ -1,1 +1,1 @@
-file:///C:/Users/Bipul/Pictures/Capture.PNG
+![Capture](https://user-images.githubusercontent.com/34317805/71283456-7b574f80-238a-11ea-9067-b2d5e0de0ee4.PNG)
