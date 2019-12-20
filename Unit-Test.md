@@ -107,7 +107,7 @@ These are the major ground rules for the PHP unit testing framework. The essenti
 # Writing The First Unit Test Case in PHP
 I will now start with a very simple test case.
 
-# Create a file FirstTest.php in UnitTestFiles/Test. Add the following code to it.
+Create a file FirstTest.php in UnitTestFiles/Test. Add the following code to it.
 
 ?php
 namespace UnitTestFiles\Test;
