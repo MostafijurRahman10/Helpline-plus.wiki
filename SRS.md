@@ -125,10 +125,10 @@ As we are going to build a responsive web application, our application will able
 |----------|---------|---------|
 |User 1|valid user signed in a. “Remember me” ticked-automatic login next time. b. “Remember me” not ticked – force login next time| display message: a. “Email address in wrong format” b. “Incorrect user name, please try again” c. “Incorrect password, please try again” d. “Service unavailable – please try again later|
 |User 2|Valid patient will see a. show doctors name b. show which specialist c. show doctors email id d. show service time |Display message: a. search valid  doctor and try again b.wrong input try again|
-|User 3|Valid patient will see a.  show  hospital  name b. show  hospital   category c. show email id d. show exact location |Display message: a. search valid  hospital and try again|
-|User 4|Valid patient will see a. show   available blood donor b. show  blood group c. show email id d. show phone number| Display message: a. search valid  blood group and try again b. search valid  blood donor and try again|
-|User 5|Valid user will see  a. show   security category b. show phone number c. show position |Display message: a. search valid  security officials and try again|
-|User 6|Valid user will see a. show   nearest fire station b. show  fire station location c. show contact number| Display message: a. search valid  fire station and try again|
+|User 3|Valid patient will see a.  show  hospital  name b. show  hospital   category c. show email id d. show exact location |Display message: a. search valid  hospital and try again b.Wrong input and try again|
+|User 4|Valid patient will see a. show   available blood donor b. show  blood group c. show email id d. show phone number| Display message: a. search valid  blood group and try again b. search valid  blood donor and try again c.b.Wrong input and try again|
+|User 5|Valid user will see  a. show   security category b. show phone number c. show position |Display message: a. search valid  security officials and try again b.b.Wrong input and try again|
+|User 6|Valid user will see a. show   nearest fire station b. show  fire station location c. show contact number| Display message: a. search valid  fire station and try again b.Wrong input and try again|
 |User 7|User with valid search a. will be able to see all the same categorized searched post | User with invalid search a. will be told searched category not found|
 |User 8|Signed in member will be able to a. post comment b. edit comment c. delete comment d. block user| Unsigned member will be asked to a. register on the site b. sign in for being able to comment|
 
