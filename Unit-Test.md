@@ -121,20 +121,8 @@ $this->assertTrue($condition);
 }
 }
 ?>
-This is very basic test.  In the first line, I mentioned the namesapace where the test files are located.
-
-In the second line, I initialized the PHPUnit testing framework. FirstTest is the test class that extends Testcase. I have declared a method `testTrueCheck()` with prefix test.
-
-In the method, I simply declares a variable `$condition = true`; I will next validate (true or false) this variable with `assertTrue`. Save the file and run it through the SSH terminal by using the following command
-
-
-
-Here is the result of our first unit test. To do another test, pass false to the variable `$condition`. The present result `$condition = true` is changed to  `$condition = false;` Run the test command in SSH terminal.
-
-
-
+This is very basic test.  In the first line, I mentioned the namesapace where the test files are located.In the second line, I initialized the PHPUnit testing framework. FirstTest is the test class that extends Testcase. I have declared a method `testTrueCheck()` with prefix test.In the method, I simply declares a variable `$condition = true`; I will next validate (true or false) this variable with `assertTrue`. Save the file and run it through the SSH terminal by using the following commandHere is the result of our first unit test. To do another test, pass false to the variable `$condition`. The present result `$condition = true` is changed to  `$condition = false;` Run the test command in SSH terminal.
 This red line indicates the failure of the test since `assertTrue` reports an error and identified $condition as false.
-
 Let’s look at another example in which a developer has created a code to take input an email address and validate it for the possible use case may be regex or for other email validation rules.
 
 <?php
@@ -169,40 +157,3 @@ final class Email
 }
 I’ve created a class called Email which saves the email value in private variable and pass it to the constructor. The constructor has ensureIsValidEmail() method which further checks the email using FILTER_VALIDATE_EMAIL and throws an exception if not valid.
 
-Now in the UnitTestFiles/Test folder, create a new file called EmailTest.php and add the following test code:
-
-<?php
-declare(strict_types=1);
-namespace UnitTestFiles\Test;
-use PHPUnit\Framework\TestCase;
-final class EmailTest extends TestCase
-{
-   public function testCanBeCreatedFromValidEmailAddress(): void
-   {
-       $this->assertInstanceOf(
-           Email::class,
-           Email::fromString('user@example.com')
-       );
-   }
-   public function testCannotBeCreatedFromInvalidEmailAddress(): void
-   {
-       $this->expectException(InvalidArgumentException::class);
-       Email::fromString('invalid');
-   }
-   public function testCanBeUsedAsString(): void
-   {
-       $this->assertEquals(
-           'user@example.com',
-           Email::fromString('user@example.com')
-       );
-   }
-}
-Here I’ve used assertInstanceOf() method which reports an error identified by $message if $actual is not an instance of $expected.
-
-So I’ve passed two arguments, the actual email class and the expected email address.The second test will take the input value and throw an invalid exception if the email value is not validated. The third test takes input value and treats it as an string.
-
-Let’s run the test on composer by running the following command:
-
-./vendor/bin/phpunit --bootstrap vendor/autoload.php Tests/EmailTest
-Conclusion
-This article explains a basic setup that help you in getting started with PHPUnit for PHP unit testing. I would like to  mention several changes in the latest version of PHPUnit. In the previous versions, the class extend with `PHPUnit_Framework_TestCase`. In the latest version, it extends with `TestCase` only. In the second article of this series, I will explain Assertions, data providers and other features in some details.
