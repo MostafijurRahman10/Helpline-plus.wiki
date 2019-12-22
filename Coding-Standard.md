@@ -1,4 +1,4 @@
-We are going to use mostly PHP for our project, we are going to follow the PHP coding standard PSR-12 for our project.
+We are going to use mostly PHP for our project, we are going to follow the PHP coding standard PSR-1 for our project.
 # Extended Coding Style Guide:
 
 The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD",
