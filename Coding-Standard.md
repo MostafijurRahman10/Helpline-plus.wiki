@@ -1,3 +1,4 @@
+# PSR-1 Basic coding standard:
 This section of the standard comprises what should be considered the standard coding elements that are required to ensure a high level of technical interoperability between shared PHP code.
 
 The key words “MUST”, “MUST NOT”, “REQUIRED”, “SHALL”, “SHALL NOT”, “SHOULD”, “SHOULD NOT”, “RECOMMENDED”, “MAY”, and “OPTIONAL” in this document are to be interpreted as described in RFC 2119.
@@ -50,14 +51,14 @@ The term “class” refers to all classes, interfaces, and traits.
 # 4.1. Constants
 Class constants MUST be declared in all upper case with underscore separators. For example:
 
-<?php
+`<?php
 namespace Vendor\Model;
 
 class Foo
 {
     const VERSION = '1.0';
     const DATE_APPROVED = '2012-06-01';
-}
+}`
 # 4.2. Properties
 This guide intentionally avoids any recommendation regarding the use of $StudlyCaps, $camelCase, or $under_score property names.
 
