@@ -82,8 +82,8 @@ class Foo extends Bar implements FooInterface
 
 Code MUST follow all rules outlined in [PSR-1].
 
-The term 'StudlyCaps' in PSR-1 MUST be interpreted as PascalCase where the first letter of
-each word is capitalized including the very first letter.
+The term 'studlyCaps' in PSR-1 MUST be interpreted as CamelCase where the first letter of
+each word is small letter and rest of the letter will be capital word.
 
 ***
 
