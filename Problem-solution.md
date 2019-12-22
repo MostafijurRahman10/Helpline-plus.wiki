@@ -1,20 +1,20 @@
 # PHP code to check whether a number is prime or Not 
-## public function PrimeCheck($Number)
+## public function primeCheck($number)
   {
-	$Flag=1;
-	if ($Number == 1 || $Number == 2) 
+	$flag=1;
+	if ($number == 1 || $number == 2) 
 		return 0; 
 			
-	for ($Count = 2; $Count <= $Number/2; $Count++)
+	for ($count = 2; $count <= $number/2; $count++)
 	{ 
-		if ($Number % $Count == 0)
+		if ($number % $count == 0)
 			{
-				Flag=0;
-				return Flag;
+				flag=0;
+				return flag;
 			}
 	} 
 	
-	if($Flag==1)
+	if($flag==1)
 		return 1; 
  }
  
@@ -22,17 +22,17 @@
 
 # find out the largest number among three integers
 
-## function MaxElement($Num1,$Num2,$Num3){
+## function maxElement($num1,$num2,$num3){
      
-      if($Num1>$Num2 && $Num1>$Num3){
-        echo $Num1;
+      if($num1>$num2 && $num1>$num3){
+        echo $num1;
       }
       else{
-        if($num2>$Num1 && $Num2>$Num3){
-          echo $Num2;
+        if($num2>$num1 && $num2>$num3){
+          echo $num2;
         }
         else
-          echo $Num3;
+          echo $num3;
       }
 
 
@@ -45,9 +45,9 @@
 /**
   *This class is named as Math that contains some methods
 
-  *which will determine maximum number between three number 
+  *which will determine the maximum number between three number 
 
-  *and check wheather a number is prime or not 
+  *and check whether a number is prime or not 
 
 */
 
@@ -97,22 +97,22 @@ class Math()
 
   */
     
-  public function PrimeCheck($Number)
+  public function primeCheck($number)
   {
-	$Flag=1;
-	if ($Number == 1 || $Number == 2) 
+	$flag=1;
+	if ($number == 1 || $number == 2) 
 		return 0; 
 			
-	for ($Count = 2; $Count <= $Number/2; $Count++)
+	for ($count = 2; $count <= $number/2; $count++)
 	{ 
-		if ($Number % $Count == 0)
+		if ($number % $count == 0)
 			{
-				Flag=0;
-				return Flag;
+				flag=0;
+				return flag;
 			}
 	} 
 	
-	if($Flag==1)
+	if($flag==1)
 		return 1; 
  }
 	
@@ -130,19 +130,19 @@ class Math()
 	
 	
 	
-  public function MaxElement($Num1,$Num2,$Num3)
+  public function maxElement($num1,$num2,$num3)
 
   { 
-    if($Num1>$Num2 && $Num1>$Num3)
+    if($num1>$num2 && $num1>$num3)
    {
-    echo $Num1;
+    echo $num1;
    }
-    elseif($num2>$Num1 && $Num2>$Num3)
+    elseif($num2>$num1 && $num2>$num3)
    {
-      echo $Num2;
+      echo $num2;
    }
     else
-      echo $Num3;
+      echo $num3;
   }
 
 
