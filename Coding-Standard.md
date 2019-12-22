@@ -33,37 +33,7 @@ The phrase “side effects” means execution of logic not directly related to d
 
 The following is an example of a file with both declarations and side effects; i.e, an example of what to avoid:
 
-<?php
-// side effect: change ini settings
-ini_set('error_reporting', E_ALL);
 
-// side effect: loads a file
-include "file.php";
-
-// side effect: generates output
-echo "<html>\n";
-
-// declaration
-function foo()
-{
-    // function body
-}
-The following example is of a file that contains declarations without side effects; i.e., an example of what to emulate:
-
-<?php
-// declaration
-function foo()
-{
-    // function body
-}
-
-// conditional declaration is *not* a side effect
-if (! function_exists('bar')) {
-    function bar()
-    {
-        // function body
-    }
-}
 # 3. Namespace and Class Names
 Namespaces and classes MUST follow an “autoloading” PSR: [PSR-0, PSR-4].
 
@@ -73,22 +43,7 @@ Class names MUST be declared in StudlyCaps.
 
 Code written for PHP 5.3 and after MUST use formal namespaces.
 
-For example:
 
-<?php
-// PHP 5.3 and later:
-namespace Vendor\Model;
-
-class Foo
-{
-}
-Code written for 5.2.x and before SHOULD use the pseudo-namespacing convention of Vendor_ prefixes on class names.
-
-<?php
-// PHP 5.2.x and earlier:
-class Vendor_Model_Foo
-{
-}
 # 4. Class Constants, Properties, and Methods
 The term “class” refers to all classes, interfaces, and traits.
 
