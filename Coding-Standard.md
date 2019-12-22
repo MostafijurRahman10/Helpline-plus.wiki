@@ -29,12 +29,6 @@ binding.
 
 ***
 
-### Previous language versions:
-
-Throughout this document, any instructions MAY be ignored if they do not exist in versions
-of PHP supported by your project.
-
-***
 
 ### Example:
 
@@ -83,7 +77,8 @@ class Foo extends Bar implements FooInterface
 Code MUST follow all rules outlined in [PSR-1].
 
 The term 'studlyCaps' in PSR-1 MUST be interpreted as CamelCase where the first letter of
-each word is small letter and rest of the letter will be capital word.
+each word is a small letter and the rest of the words will start with a capital letter.
+CamelCase is the practice of writing phrases such that each word or abbreviation in the middle of the phrase begins with a capital letter, with no intervening spaces or punctuation. Common examples include "iPhone" and "eBay". 
 
 ***
 
@@ -615,39 +610,7 @@ for (
 
 ***
 
-### 5.5 `foreach`:
 
-A `foreach` statement looks like the following. Note the placement of
-parentheses, spaces, and braces.
-
-~~~php
-<?php
-
-foreach ($iterable as $key => $value) {
-    // foreach body
-}
-~~~
-
-***
-
-### 5.6 `try`, `catch`, `finally`:
-
-A `try-catch-finally` block looks like the following. Note the placement of
-parentheses, spaces, and braces.
-
-~~~php
-<?php
-
-try {
-    // try body
-} catch (FirstThrowableType $e) {
-    // catch body
-} catch (OtherThrowableType | AnotherThrowableType $e) {
-    // catch body
-} finally {
-    // finally body
-}
-~~~
 
 ***
 
